@@ -9,10 +9,12 @@ Step 1: Create a udev permission rule
 
 You need to tell the Linux kernel to let users access raw HID devices.
 1. Open your terminal on the Pi 5.
-2. Create and open a new rules file by running:bash
+2. Create and open a new rules file by running:
+
 sudo nano /etc/udev/rules.d/99-hidraw-permissions.rules
 
-3. Paste the following line into the file:text
+3. Paste the following line into the file
+
 KERNEL=="hidraw*", SUBSYSTEM=="hidraw", MODE="0666", TAG+="uaccess", TAG+="udev-acl"
 
 4. Save and exit (Press Ctrl+O, hit Enter, then press Ctrl+X).
