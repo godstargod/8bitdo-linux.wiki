@@ -36,7 +36,7 @@ Once you have applied the udev rule, re-plugged the device, and allowed Snap acc
 
 
 cheers to the main developper of this project , programming every keys is a step up close to a prehkeytech keyboard (pos) type of programming.
-quick assigning jumbo abxy button is then really easy from the keyboard to the new keyboard customisation , but i still really miss that its not included in this project yet.
+quick assigning jumbo abxy button is then really easy from the keyboard to the new keyboard customisation , but i still really miss that its not included in this project yet (edit jumbo button in app).
 
--meanwhile its a pretty pro solid work to start with while i try to either add it or myself of suggest it to the proper dev.
+-meanwhile its a pretty pro solid work to start with , with way more function than the original,  while i try to either add it or myself , i hope this suggesttion reach its original author. cheers bud awesome program that the world needed.
 
