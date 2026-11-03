@@ -11,23 +11,24 @@ You need to tell the Linux kernel to let users access raw HID devices.
 1. Open your terminal on the Pi 5.
 2. Create and open a new rules file by running:bash
 sudo nano /etc/udev/rules.d/99-hidraw-permissions.rules
-Use code with caution.
+
 3. Paste the following line into the file:text
 KERNEL=="hidraw*", SUBSYSTEM=="hidraw", MODE="0666", TAG+="uaccess", TAG+="udev-acl"
-Use code with caution.
+
 4. Save and exit (Press Ctrl+O, hit Enter, then press Ctrl+X).
-5. Reload the rules to apply the change immediately:bash
+5. Reload the rules to apply the change immediately:
+
 sudo udevadm control --reload-rules && sudo udevadm trigger
-Use code with caution.
+
 6. Unplug your USB receiver (or keyboard) and plug it back in.
 
 Step 2: Fix the Chromium Snap restriction (Crucial for Ubuntu)
 
 If you are using the default Chromium installed on Ubuntu, it runs inside a restricted Snap container. Even with the rule above, the Snap container blockades raw hardware access.
 To give the Chromium Snap permission to use your hardware, run this command in your terminal:
-bash
+
 snap connect chromium:raw-usb
-Use code with caution.
+
 (If you are using regular Google Chrome or an un-snapped Chromium, you can skip this step).
 Once you have applied the udev rule, re-plugged the device, and allowed Snap access, restart Chromium. The "Failed to open the device" error should disappear when you click connect.
 
